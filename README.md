@@ -347,15 +347,13 @@ Here are some of my selected GitHub projects and repositories.
 🎨 Cursor Animator Studio
 A project focused on cursor animation and interactive visual behaviour.
 <p align="left">
-
-  <a href="https://github.com/Anshu-Kashyap-cmd/cursor-animator-studio">
-    <img src="https://img.shields.io/badge/View%20Repository-Cursor%20Animator%20Studio-181717?style=for-the-badge&logo=github" alt="Cursor Animator Studio Repository">
+  <a href="https://anshu-kashyap-cmd.github.io/cursor-animator-studio/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-CURSOR_ANIMATOR_STUDIO-E8793A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Cursor Animator Studio Live Demo">
   </a>
-
 </p>
 
-Repository:
-https://github.com/Anshu-Kashyap-cmd/cursor-animator-studio
+**Live Demo:** https://anshu-kashyap-cmd.github.io/cursor-animator-studio/  
+**Repository:** https://github.com/Anshu-Kashyap-cmd/cursor-animator-studio
 🎨 Abrol-art
 A creative project and repository for experimenting with visual and art-oriented development.
 <p align="left">
