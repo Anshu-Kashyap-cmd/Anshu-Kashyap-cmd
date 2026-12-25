@@ -15,9 +15,9 @@
   <a href="mailto:vanshkashyap.in@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://aicreation2026.blogspot.com/">
-    <img src="https://img.shields.io/badge/Website-AI%20Creation%202026-0A66C2?style=for-the-badge&logo=blogger&logoColor=white" alt="AI Creation 2026">
-  </a>
+  <a href="https://anshukashyapdev.blogspot.com/">
+  <img src="https://img.shields.io/badge/Website-Anshu%20Kashyap%20Dev-E8793A?style=for-the-badge&logo=blogger&logoColor=white" alt="Anshu Kashyap Dev">
+</a>
 </p>
 
 <p>
