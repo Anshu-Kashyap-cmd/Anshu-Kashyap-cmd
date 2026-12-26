@@ -354,30 +354,7 @@ A project focused on cursor animation and interactive visual behaviour.
 
 **Live Demo:** https://anshu-kashyap-cmd.github.io/cursor-animator-studio/  
 **Repository:** https://github.com/Anshu-Kashyap-cmd/cursor-animator-studio
-🎨 Abrol-art
-A creative project and repository for experimenting with visual and art-oriented development.
-<p align="left">
 
-  <a href="https://github.com/Anshu-Kashyap-cmd/Abrol-art">
-    <img src="https://img.shields.io/badge/View%20Repository-Abrol--art-181717?style=for-the-badge&logo=github" alt="Abrol-art Repository">
-  </a>
-
-</p>
-
-Repository:
-https://github.com/Anshu-Kashyap-cmd/Abrol-art
-🧮 Bordeermath Landing Page
-A landing-page project created as part of my web development and UI experimentation work.
-<p align="left">
-
-  <a href="https://github.com/Anshu-Kashyap-cmd/Bordeermathlandingpage">
-    <img src="https://img.shields.io/badge/View%20Repository-Bordeermath%20Landing%20Page-181717?style=for-the-badge&logo=github" alt="Bordeermath Landing Page Repository">
-  </a>
-
-</p>
-
-Repository:
-https://github.com/Anshu-Kashyap-cmd/Bordeermathlandingpage
 👤 Anshu Kashyap GitHub Profile
 This is my GitHub profile repository containing the README and profile presentation.
 <p align="left">
@@ -390,18 +367,7 @@ This is my GitHub profile repository containing the README and profile presentat
 
 Repository:
 https://github.com/Anshu-Kashyap-cmd/Anshu-Kashyap-cmd
-⚡ Voltzone
-An experimental project focused on building practical software and exploring development workflows.
-<p align="left">
 
-  <a href="https://github.com/Anshu-Kashyap-cmd/voltzone">
-    <img src="https://img.shields.io/badge/View%20Repository-Voltzone-181717?style=for-the-badge&logo=github" alt="Voltzone Repository">
-  </a>
-
-</p>
-
-Repository:
-https://github.com/Anshu-Kashyap-cmd/voltzone
 🧠 My Project-Building Method
 I generally approach a new project like this:
                  ┌──────────────────┐
